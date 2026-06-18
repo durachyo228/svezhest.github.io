@@ -1,0 +1,251 @@
+/* ABOUT — страница «О магазине» */
+
+.about-hero {
+  background: linear-gradient(135deg, var(--color-dark-green), #0e2619);
+  padding: 64px 0 56px;
+  position: relative;
+  overflow: hidden;
+}
+.about-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 60% 30%, rgba(201,168,76,.12), transparent 55%);
+}
+.about-hero__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.about-hero__title { color: var(--color-white); margin-bottom: 16px; }
+.about-hero__text { color: rgba(255,255,255,.7); font-size: 1.05rem; line-height: 1.75; margin-bottom: 28px; }
+
+
+/* Преимущества */
+.about-advantages {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.about-advantage {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-gray-light);
+  transition: all var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.about-advantage::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition);
+}
+.about-advantage:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.about-advantage:hover::before { transform: scaleX(1); }
+.about-advantage__icon {
+  font-size: 2.5rem;
+  margin-bottom: 18px;
+  display: block;
+}
+.about-advantage__title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-dark-green);
+  margin-bottom: 10px;
+}
+.about-advantage__text {
+  font-size: .9rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+/* Торговый зал: галерея 3 фото */
+.hall-section { background: #f8faf8; }
+
+.hall-gallery {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.hall-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Общие стили карточки */
+.hall-photo {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--color-dark-green);
+}
+
+.hall-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s cubic-bezier(.25,.46,.45,.94);
+}
+.hall-photo:hover img { transform: scale(1.06); }
+
+/* Два маленьких — делят оставшуюся высоту */
+.hall-col .hall-photo {
+  flex: 1;
+  min-height: 0;
+}
+.hall-col .hall-photo img {
+  height: 100%;
+  min-height: 140px;
+}
+
+/* Оверлей */
+.hall-photo__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(14,38,25,.72) 0%, transparent 55%);
+  opacity: 0;
+  transition: opacity .35s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 20px 24px;
+}
+.hall-photo:hover .hall-photo__overlay { opacity: 1; }
+
+.hall-photo__zoom {
+  font-size: 1.4rem;
+  color: rgba(255,255,255,.75);
+  margin-bottom: 8px;
+  line-height: 1;
+}
+
+.hall-photo__caption {
+  font-size: .85rem;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Уголок-бейдж на главном фото */
+.hall-photo--main::after {
+  content: 'Торговый зал';
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: var(--color-gold);
+  color: #1a1a1a;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+/* Лайтбокс */
+.hall-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(10,20,14,.94);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+}
+.hall-lightbox--open { display: flex; }
+
+.hall-lightbox__img-wrap {
+  max-width: 90vw;
+  max-height: 80vh;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0,0,0,.7);
+}
+.hall-lightbox__img-wrap img {
+  max-width: 90vw;
+  max-height: 80vh;
+  object-fit: contain;
+  display: block;
+}
+
+.hall-lightbox__close {
+  position: absolute;
+  top: 20px; right: 28px;
+  background: none;
+  border: none;
+  color: rgba(255,255,255,.7);
+  font-size: 2.4rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: color .2s;
+}
+.hall-lightbox__close:hover { color: #fff; }
+
+.hall-lightbox__nav {
+  position: absolute;
+  top: 50%; transform: translateY(-50%);
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 50%;
+  width: 52px; height: 52px;
+  font-size: 2rem;
+  color: #fff;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background .2s;
+}
+.hall-lightbox__nav:hover { background: rgba(255,255,255,.2); }
+.hall-lightbox__nav--prev { left: 20px; }
+.hall-lightbox__nav--next { right: 20px; }
+
+.hall-lightbox__caption {
+  color: rgba(255,255,255,.6);
+  font-size: .85rem;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Адаптив */
+@media (max-width: 900px) {
+  .hall-gallery { grid-template-columns: 1fr; }
+  .hall-photo--main { height: 320px; }
+  .hall-col { flex-direction: row; }
+  .hall-col .hall-photo { min-height: 200px; }
+}
+@media (max-width: 560px) {
+  .hall-col { flex-direction: column; }
+  .hall-lightbox__nav { display: none; }
+}
+
+@media (max-width: 1024px) {
+  .about-history { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (max-width: 768px) {
+  .about-hero__inner { grid-template-columns: 1fr; }
+  .about-advantages { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .about-advantages { grid-template-columns: 1fr; }
+}

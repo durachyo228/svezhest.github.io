@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новости и акции — Свежесть</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/news.css">
+</head>
+
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <div class="news-hero">
+    <div class="container">
+      <div class="news-hero__inner">
+        <nav class="breadcrumb">
+          <span class="breadcrumb__item"><a href="index.html">Главная</a></span>
+          <span class="breadcrumb__item breadcrumb__item--active">Новости</span>
+        </nav>
+        <h1 class="news-hero__title">Новости и акции</h1>
+        <p class="news-hero__subtitle">Новинки ассортимента, специальные предложения и события магазина</p>
+        <div class="news-hero__divider"></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Слайдер новостей -->
+      <div class="news-slider">
+        <div class="news-slider__track-wrap">
+          <div class="news-slider__track">
+
+            <!-- Слайд 1 -->
+            <div class="news-slide">
+              <div class="news-slide__img">
+                <img class="slide__img" src="images/armavir.webp" alt="Поступление">
+              </div>
+              <div class="news-slide__body">
+                <span class="news-slide__label news-slide__label--tag">Новинки</span>
+                <div class="news-slide__date">20 мая 2026</div>
+                <h2 class="news-slide__title">Поступление разливного пива от Армавирской пивоварни</h2>
+                <p class="news-slide__excerpt">В наш магазин поступила новая партия разливного пива от известной
+                  пивоварни. Все сорта непастеризованные, свежие поставки каждую неделю.</p>
+                <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                  заказ</a>
+              </div>
+            </div>
+
+            <!-- Слайд 2 -->
+            <div class="news-slide">
+              <div class="news-slide__img">
+                <img class="slide__img" src="images/karta.webp" alt="Карта лояльности">
+              </div>
+              <div class="news-slide__body">
+                <span class="news-slide__label news-slide__label--promo">Акции</span>
+                <div class="news-slide__date">15 мая 2026</div>
+                <h2 class="news-slide__title">Запуск программы лояльности «Своих»</h2>
+                <p class="news-slide__excerpt">Мы рады представить нашу новую программу лояльности «Своих». Теперь за
+                  каждый рубль покупки вы получаете 1 балл. Накопленными баллами можно оплачивать до 30% стоимости
+                  следующих покупок. Карту можно оформить бесплатно на кассе.</p>
+                <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                  заказ</a>
+              </div>
+            </div>
+
+
+
+            <!-- Слайд 3 -->
+            <div class="news-slide">
+              <div class="news-slide__img">
+                <img class="slide__img" src="images/skidki.webp" alt="Скидки 20%">
+              </div>
+              <div class="news-slide__body">
+                <span class="news-slide__label news-slide__label--promo">Акции</span>
+                <div class="news-slide__date">5 мая 2026</div>
+                <h2 class="news-slide__title">Счастливые часы — скидка 20% каждый будний день</h2>
+                <p class="news-slide__excerpt">Каждый будний день с 15:00 до 18:00 действует скидка 20% на всё разливное
+                  пиво. Отличная возможность попробовать новые сорта или взять любимое с выгодой. Скидка суммируется с
+                  бонусной программой.</p>
+                <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                  заказ</a>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+
+        <!-- Стрелки -->
+        <button class="news-slider__arrow news-slider__arrow--prev" aria-label="Назад">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <path d="M14 4L7 11L14 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button class="news-slider__arrow news-slider__arrow--next" aria-label="Вперёд">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <path d="M8 4L15 11L8 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+
+
+
+
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="components.js"></script>
+  <script>
+    (function () {
+      const track = document.querySelector('.news-slider__track');
+      const slides = document.querySelectorAll('.news-slide');
+      const dots = document.querySelectorAll('.news-slider__dot');
+      const btnPrev = document.querySelector('.news-slider__arrow--prev');
+      const btnNext = document.querySelector('.news-slider__arrow--next');
+      let current = 0;
+      let autoTimer;
+
+      function goTo(idx) {
+        current = (idx + slides.length) % slides.length;
+        track.style.transform = `translateX(-${current * 100}%)`;
+        dots.forEach((d, i) => d.classList.toggle('news-slider__dot--active', i === current));
+      }
+
+      btnPrev.addEventListener('click', () => { goTo(current - 1); resetAuto(); });
+      btnNext.addEventListener('click', () => { goTo(current + 1); resetAuto(); });
+      dots.forEach(d => d.addEventListener('click', () => { goTo(+d.dataset.index); resetAuto(); }));
+
+      // свайп
+      let startX = 0;
+      track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+      track.addEventListener('touchend', e => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 50) { goTo(dx < 0 ? current + 1 : current - 1); resetAuto(); }
+      });
+
+      function startAuto() { autoTimer = setInterval(() => goTo(current + 1), 5000); }
+      function resetAuto() { clearInterval(autoTimer); startAuto(); }
+      startAuto();
+    })();
+  </script>
+</body>
+
+</html>

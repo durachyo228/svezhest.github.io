@@ -1,0 +1,199 @@
+/* CATALOG — каталог продукции */
+
+/* Заголовок страницы */
+.page-hero {
+  background: linear-gradient(135deg, var(--color-dark-green) 0%, #183325 100%);
+  padding: 64px 0 56px;
+  position: relative;
+  overflow: hidden;
+}
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 80% 50%, rgba(201,168,76,.1), transparent 60%);
+}
+.page-hero__inner { position: relative; z-index: 1; }
+.page-hero__title { color: var(--color-white); margin-bottom: 10px; }
+.page-hero__subtitle {
+  color: rgba(255,255,255,.6);
+  font-size: 1.05rem;
+  max-width: 560px;
+}
+.page-hero__divider {
+  width: 48px;
+  height: 3px;
+  background: var(--color-gold);
+  border-radius: 2px;
+  margin: 16px 0 0;
+}
+
+/* Категории-табы */
+.catalog-tabs {
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-gray-light);
+  position: sticky;
+  top: 105px;
+  z-index: 100;
+}
+.catalog-tabs__inner {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.catalog-tabs__inner::-webkit-scrollbar { display: none; }
+
+.catalog-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 24px;
+  font-size: .88rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--color-gray);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: all var(--transition);
+  background: none;
+}
+.catalog-tab:hover { color: var(--color-dark-green); }
+.catalog-tab--active {
+  color: var(--color-dark-green);
+  border-bottom-color: var(--color-gold);
+}
+.catalog-tab__icon { font-size: 1.1rem; }
+
+/* Описание категории */
+.catalog-intro { margin-bottom: 40px; }
+.catalog-intro__text {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  max-width: 720px;
+  line-height: 1.75;
+}
+
+/* Основная сетка каталога */
+.catalog-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Сетка товаров */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Карточка товара (расширенная) */
+.item-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-gray-light);
+  transition: all var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+.item-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-5px);
+}
+
+.item-card__img-wrap {
+  position: relative;
+  aspect-ratio: 3/4;
+  background: linear-gradient(135deg, var(--color-off-white), #e8e4da);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.item-card__img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.item-card:hover .item-card__img { transform: scale(1.06); }
+.item-card__placeholder { font-size: 5rem; color: rgba(26,58,42,.12); }
+
+.item-card__badges {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.item-card__body {
+  padding: 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.item-card__category {
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--color-gold);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.item-card__name {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-dark-green);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+.item-card__meta {
+  display: flex;
+  gap: 14px;
+  font-size: .8rem;
+  color: var(--color-gray);
+  margin-bottom: 10px;
+}
+.item-card__meta-item { display: flex; align-items: center; gap: 4px; }
+.item-card__desc {
+  font-size: .85rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 16px;
+  flex: 1;
+}
+.item-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+.item-card__price {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-dark-green);
+}
+.item-card__price sup {
+  font-size: .75rem;
+  font-weight: 400;
+  color: var(--color-gray);
+}
+
+/* Адаптип */
+@media (max-width: 1024px) {
+  .catalog-layout { grid-template-columns: 1fr; }
+  .catalog-sidebar { display: none; }
+  .catalog-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+  .catalog-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .catalog-grid { grid-template-columns: 1fr; }
+}

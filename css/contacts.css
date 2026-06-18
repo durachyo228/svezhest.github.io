@@ -1,0 +1,126 @@
+/* CONTACTS — страница контактов */
+
+.contacts-hero {
+  background: linear-gradient(135deg, var(--color-dark-green), #0e2619);
+  padding: 64px 0 56px;
+  position: relative;
+  overflow: hidden;
+}
+.contacts-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 50%, rgba(201,168,76,.1), transparent 55%);
+}
+.contacts-hero__inner { position: relative; z-index: 1; }
+.contacts-hero__title { color: var(--color-white); margin-bottom: 10px; }
+.contacts-hero__subtitle { color: rgba(255,255,255,.6); font-size: 1.05rem; }
+.contacts-hero__divider {
+  width: 48px; height: 3px;
+  background: var(--color-gold);
+  border-radius: 2px;
+  margin: 16px 0 0;
+}
+
+/* Основной макет контактов */
+.contacts-layout {
+  display: grid;
+  gap: 48px;
+  align-items: start;
+  
+}
+
+/* Блок информации */
+.contacts-info
+.contacts-info__section { margin-bottom: 36px; }
+.contacts-info__section-title {
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-weight: 700;
+  color: var(--color-gold);
+  font-family: var(--font-body);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.contact-detail {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+.contact-detail__icon {
+  width: 42px; height: 42px;
+  background: var(--color-off-white);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  border: 1px solid var(--color-gray-light);
+}
+.contact-detail__body 
+.contact-detail__label {
+  font-size: .75rem;
+  color: var(--color-gray);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.contact-detail__value {
+  font-weight: 600;
+  color: var(--color-dark-green);
+  font-size: .95rem;
+}
+.contact-detail__value a {
+  color: var(--color-dark-green);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+.contact-detail__value a:hover { color: var(--color-gold); }
+
+/* График работы */
+.schedule-table { width: 100%; border-collapse: collapse; }
+.schedule-table tr { border-bottom: 1px solid var(--color-gray-light); }
+.schedule-table tr:last-child { border-bottom: none; }
+.schedule-table td {
+  padding: 10px 0;
+  font-size: .9rem;
+  color: var(--color-text-muted);
+}
+.schedule-table td:first-child { color: var(--color-dark-green); font-weight: 600; width: 55%; }
+.schedule-table td:last-child { text-align: right; color: var(--color-gold); font-weight: 600; }
+.schedule-row--today td { color: var(--color-dark-green) !important; font-weight: 700 !important; }
+.schedule-row--today td:last-child { color: var(--color-green) !important; }
+.schedule-row--closed td:last-child { color: var(--color-gray) !important; }
+
+/* Карта */
+.contacts-map {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-gray-light);
+}
+.contacts-map__frame {
+  width: 100%;
+  height: 440px;
+  border: none;
+  display: block;
+  background: var(--color-off-white);
+}
+
+/* Адаптип */
+@media (max-width: 1024px) {
+  .contacts-layout { grid-template-columns: 1fr; }
+  .contacts-quick { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .contacts-quick { grid-template-columns: 1fr 1fr; }
+  .contacts-form__row { grid-template-columns: 1fr; }
+}

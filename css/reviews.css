@@ -1,0 +1,247 @@
+/* REVIEWS — страница отзывов */
+
+.reviews-hero {
+  background: linear-gradient(135deg, var(--color-dark-green), #0e2619);
+  padding: 64px 0 56px;
+  position: relative;
+  overflow: hidden;
+}
+.reviews-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 70% 40%, rgba(201,168,76,.1), transparent 55%);
+}
+.reviews-hero__inner { position: relative; z-index: 1; }
+.reviews-hero__title { color: var(--color-white); margin-bottom: 10px; }
+.reviews-hero__subtitle { color: rgba(255,255,255,.6); font-size: 1.05rem; }
+.reviews-hero__divider {
+  width: 48px; height: 3px;
+  background: var(--color-gold);
+  border-radius: 2px;
+  margin: 16px 0 0;
+}
+
+/* Статистика */
+.reviews-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 56px;
+}
+.reviews-stat {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-gray-light);
+  transition: transform var(--transition);
+}
+.reviews-stat:hover { transform: translateY(-4px); }
+.reviews-stat__number {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--color-dark-green);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.reviews-stat__number span { color: var(--color-gold); }
+.reviews-stat__label {
+  font-size: .82rem;
+  color: var(--color-gray);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-weight: 600;
+}
+.reviews-stat__stars {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: var(--color-gold);
+}
+
+/* Макет страницы */
+.reviews-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 48px;
+  align-items: start;
+}
+
+/* Список отзывов */
+.reviews-list { display: flex; flex-direction: column; gap: 24px; }
+
+.review-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-gray-light);
+  transition: all var(--transition);
+}
+.review-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+
+.review-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+.review-card__author { display: flex; align-items: center; gap: 14px; }
+.review-card__avatar {
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-dark-green), var(--color-green));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  flex-shrink: 0;
+}
+.review-card__name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-dark-green);
+  margin-bottom: 2px;
+}
+.review-card__date {
+  font-size: .78rem;
+  color: var(--color-gray);
+}
+.review-card__stars {
+  display: flex;
+  gap: 3px;
+  color: var(--color-gold);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.review-card__text {
+  font-size: .95rem;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+  position: relative;
+  padding-left: 18px;
+}
+.review-card__text::before {
+  content: '"';
+  position: absolute;
+  left: 0;
+  top: -6px;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--color-gold);
+  line-height: 1;
+}
+
+/* Форма отзыва */
+.review-form-wrap {
+  position: sticky;
+  top: 100px;
+}
+
+.review-form {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-gray-light);
+}
+.review-form__title {
+  font-size: 1.5rem;
+  color: var(--color-dark-green);
+  margin-bottom: 6px;
+}
+.review-form__subtitle {
+  font-size: .88rem;
+  color: var(--color-gray);
+  margin-bottom: 28px;
+}
+
+.form-group { margin-bottom: 20px; }
+
+.form-group__label {
+  display: block;
+  font-size: .82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--color-dark-green);
+  margin-bottom: 8px;
+}
+.form-group__label--required::after {
+  content: ' *';
+  color: var(--color-gold);
+}
+
+.form-group__input,
+.form-group__textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 2px solid var(--color-gray-light);
+  border-radius: var(--radius);
+  font-size: .95rem;
+  color: var(--color-text);
+  background: var(--color-off-white);
+  transition: border-color var(--transition), box-shadow var(--transition);
+  resize: none;
+}
+.form-group__input:focus,
+.form-group__textarea:focus {
+  border-color: var(--color-dark-green);
+  box-shadow: 0 0 0 3px rgba(26,58,42,.08);
+  background: var(--color-white);
+}
+.form-group__input::placeholder,
+.form-group__textarea::placeholder { color: var(--color-gray); }
+.form-group__textarea { min-height: 130px; line-height: 1.65; }
+
+/* Рейтинг-звёзды в форме */
+.form-stars {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.form-stars__star {
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--color-gray-light);
+  transition: color var(--transition), transform var(--transition);
+  line-height: 1;
+}
+.form-stars__star:hover,
+.form-stars__star--active { color: var(--color-gold); transform: scale(1.15); }
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+.form-actions .btn { flex: 1; justify-content: center; }
+
+.form-note {
+  font-size: .75rem;
+  color: var(--color-gray);
+  margin-top: 14px;
+  text-align: center;
+}
+
+/* Адаптип */
+@media (max-width: 1024px) {
+  .reviews-layout { grid-template-columns: 1fr; }
+  .review-form-wrap { position: static; }
+  .reviews-stats { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .reviews-stats { grid-template-columns: 1fr 1fr; }
+  .review-card { padding: 22px; }
+  .review-form { padding: 24px; }
+}

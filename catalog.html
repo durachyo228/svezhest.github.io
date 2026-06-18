@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Наша продукция — Свежесть</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/catalog.css">
+</head>
+
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <!-- Заголовок страницы -->
+  <div class="page-hero">
+    <div class="container">
+      <div class="page-hero__inner">
+        <nav class="breadcrumb">
+          <span class="breadcrumb__item"><a href="index.html">Главная</a></span>
+          <span class="breadcrumb__item breadcrumb__item--active">Наша продукция</span>
+        </nav>
+        <h1 class="page-hero__title">Каталог</h1>
+        <p class="page-hero__subtitle">Более 3 сортов разливного пива, безалкогольных напитков и закусок на любой вкус
+        </p>
+        <div class="page-hero__divider"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Табы категорий -->
+  <div class="catalog-tabs">
+    <div class="container">
+      <div class="catalog-tabs__inner">
+        <a href="#draft" class="catalog-tab catalog-tab--active" id="tab-draft">
+          <span class="catalog-tab__icon">🍺</span> Разливное пиво
+        </a>
+        <a href="#craft" class="catalog-tab" id="tab-craft">
+          <span class="catalog-tab__icon">🍋</span> Фруктовое пиво
+        </a>
+        <a href="#import" class="catalog-tab" id="tab-import">
+          <span class="catalog-tab__icon">🍻</span> Обычное пиво
+        </a>
+        <a href="#soft" class="catalog-tab" id="tab-soft">
+          <span class="catalog-tab__icon">🥤</span> Безалкогольные напитки
+        </a>
+        <a href="#snacks" class="catalog-tab" id="tab-snacks">
+          <span class="catalog-tab__icon">🥨</span> Закуски
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="draft">
+    <div class="container">
+
+      <div class="catalog-intro">
+        <p class="catalog-intro__text">
+          Разливное пиво — наша специализация. Свежие поставки каждый день напрямую с пивоварен.
+          В нашем магазине представлены светлые сорта.
+        </p>
+      </div>
+
+      <!-- Сетка товаров -->
+      <div class="catalog-grid">
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/crop.webp" alt="армавирское">
+            </div>
+            <div class="item-card__badges"><span class="badge badge--new">Новинка</span></div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Разливное • Светлое</div>
+            <div class="item-card__name"> Армавирское фильтрованное</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">4.5%</span>
+              <span class="item-card__meta-item">Россия</span>
+            </div>
+            <p class="item-card__desc">На первом плане ощущается мягкая хлебно-зерновая основа. Пиво плотное, питкое и
+              сбалансированное.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">200 <sup>руб/л</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/hadiji.webp" alt="хадыжи">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Разливное • Светлое</div>
+            <div class="item-card__name">Хадыженское </div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">4.0%</span>
+              <span class="item-card__meta-item">Россия</span>
+            </div>
+            <p class="item-card__desc">Чистый, выраженный солодовый. В теле напитка улавливаются мягкие тона
+              свежеиспеченного хлеба и зерна.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">180 <sup>руб/л</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img src="images/maykop.webp" alt="">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Разливное • Светлое</div>
+            <div class="item-card__name">Майкопское честное</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">4.0%</span>
+              <span class="item-card__meta-item">Россия</span>
+            </div>
+            <p class="item-card__desc">Обладает чистым зерновым профилем и приятным карамельным оттенком. Пьется очень
+              легко и хорошо.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">185 <sup>руб/л</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- ФРУКТОВОЕ -->
+  <section class="section section--gray" id="craft">
+    <div class="container">
+      <h2 style="margin-bottom:12px;">Фруктовое пиво</h2>
+      <p style="color:var(--color-text-muted);margin-bottom:32px;">Авторские рецепты независимых пивоварен —
+        нестандартно и вкусно</p>
+      <div class="catalog-grid">
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/essa.webp" alt="есса">
+            </div>
+            <div class="item-card__badges"><span class="badge badge--new">Новинка</span></div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Фруктовое</div>
+            <div class="item-card__name">Эсса ананас грейпфрут</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">6.5%</span>
+              <span class="item-card__meta-item">Россия</span>
+            </div>
+            <p class="item-card__desc">Легкая и освежающая альтернатива клубным алкогольным коктейлям.
+            </p>
+            <div class="item-card__footer">
+              <div class="item-card__price">140 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/nemiroff.webp" alt="nemiroff">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Фруктовое</div>
+            <div class="item-card__name">Nemiroff ананас, ром, кокос</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">7.0%</span>
+              <span class="item-card__meta-item">Россия</span>
+            </div>
+            <p class="item-card__desc">Имитирует профиль классических карибских пляжных напитков (Пинья Колада и Блю Гавайи).</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">100 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/garret.webp" alt="garret">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Фруктовое</div>
+            <div class="item-card__name">Tony's Garret Hard Lemon</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">4.6%</span>
+              <span class="item-card__meta-item">«Балтика»</span>
+            </div>
+            <p class="item-card__desc">Цитрусовый, кисло-сладкий, с выраженными нотами лимонного сока, без выраженной пивной горечи.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">120 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ОБЫЧНОЕ -->
+  <section class="section" id="import">
+    <div class="container">
+      <h2 style="margin-bottom:12px;">Обычное пиво</h2>
+      <p style="color:var(--color-text-muted);margin-bottom:32px;">Лучшие сорта из России</p>
+      <div class="catalog-grid">
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/melnik.webp" alt="Старый мельник">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Обычное • Мягкое</div>
+            <div class="item-card__name">Старый Мельник</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">4.3%</span>
+              <span class="item-card__meta-item">0.5 л</span>
+            </div>
+            <p class="item-card__desc">Известная российская марка пива, выпускаемая с 1999 года.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">110 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/belorechenskoe.webp" alt="Белореченское">
+            </div>
+            <div class="item-card__badges"><span class="badge badge--new">Новинка</span></div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Обычное • Живое</div>
+            <div class="item-card__name">Белореченское</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item"> 4.0%</span>
+              <span class="item-card__meta-item">0.5 л</span>
+            </div>
+            <p class="item-card__desc">напитки готовятся по классическим рецептам без добавления консервантов, ГМО, ферментов и несоложеного сырья.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">105 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/apsheronsk.webp" alt="Апшеронское">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Обычное • Живое</div>
+            <div class="item-card__name">Апшеронское Светлое</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">4.0%</span>
+              <span class="item-card__meta-item">0.5 л</span>
+            </div>
+            <p class="item-card__desc">Варится с добавлением Баварского солода, имеет мягкий солодовый вкус практически без хмелевой горечи.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">100 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- БЕЗАЛКОГОЛЬНЫЕ -->
+  <section class="section section--gray" id="soft">
+    <div class="container">
+      <h2 style="margin-bottom:12px;">Безалкогольные напитки</h2>
+      <p style="color:var(--color-text-muted);margin-bottom:32px;">Свежие лимонады, квасы и безалкогольное пиво</p>
+      <div class="catalog-grid">
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/natahtary.webp" alt="Натахтари">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Лимонад</div>
+            <div class="item-card__name">Натахтари фейхоа</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">0.5 л</span>
+              <span class="item-card__meta-item">Россия</span>
+            </div>
+            <p class="item-card__desc">Освежающий лимонад на натуральных ингредиентах. Без искусственных красителей.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">135 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/kvas.webp" alt="Староминский">
+            </div>
+            <div class="item-card__badges"><span class="badge badge--new">Новинка</span></div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Квас</div>
+            <div class="item-card__name">Квас Староминский Традиционный</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">0.5 л</span>
+              <span class="item-card__meta-item">Россия</span>
+            </div>
+            <p class="item-card__desc">Традиционный русский квас. Сброжен на живых дрожжах по старинному рецепту.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">75 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/baltika 0.webp" alt="Балтика 0">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Безалкогольное пиво</div>
+            <div class="item-card__name">Балтика №0 светлое</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">0.45 л</span>
+              <span class="item-card__meta-item">Россия</span>
+            </div>
+            <p class="item-card__desc">Настоящий вкус пшеничного пива без алкоголя. Для тех, кто за рулём или в ЗОЖ.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">110 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАКУСКИ -->
+  <section class="section" id="snacks">
+    <div class="container">
+      <h2 style="margin-bottom:12px;">Закуски</h2>
+      <p style="color:var(--color-text-muted);margin-bottom:32px;">Идеальное сопровождение к пиву — снеки, рыба, мясные
+        деликатесы</p>
+      <div class="catalog-grid">
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/kirieshki.webp" alt="Кириешки семга сыр">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Закуска • Сухарики</div>
+            <div class="item-card__name">Кириешки "Семга", с сыром с соусом тар-тар</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">85 г</span>
+            </div>
+            <p class="item-card__desc">Сухарики с пикантными вкусами нового поколения, изготовленные по уникальной технологии обеспечивающей хруст и легкость.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">60 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/arahis.webp" alt="Крутой окер арахис">
+            </div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Закуска • Арахис</div>
+            <div class="item-card__name">Арахис Крутой Окер жареный очищенный соленый</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">70 г</span>
+            </div>
+            <p class="item-card__desc">Классические жареные очищенные ядра.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">70 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="item-card__img-wrap">
+            <div class="item-card__placeholder">
+              <img class="img__product" src="images/sneki.webp" alt="Снэкушки">
+            </div>
+            <div class="item-card__badges"><span class="badge badge--new">Новинка</span></div>
+          </div>
+          <div class="item-card__body">
+            <div class="item-card__category">Закуска • Сухарики</div>
+            <div class="item-card__name">Снэкушки «Вареные раки»</div>
+            <div class="item-card__meta">
+              <span class="item-card__meta-item">80 г</span>
+            </div>
+            <p class="item-card__desc">Хрустящие снэки с натуральными приправами. Свежая выпечка каждый день.</p>
+            <div class="item-card__footer">
+              <div class="item-card__price">180 <sup>руб</sup></div>
+              <a href="tel:+79189236074" class="btn btn--primary" style="padding:9px 18px;font-size:.8rem;">сделать
+                заказ</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="components.js"></script>
+  <script>
+    // Активный таб по хешу
+    document.addEventListener('DOMContentLoaded', () => {
+      const hash = location.hash || '#draft';
+      document.querySelectorAll('.catalog-tab').forEach(t => t.classList.remove('catalog-tab--active'));
+      const active = document.querySelector(`.catalog-tab[href="${hash}"]`);
+      if (active) active.classList.add('catalog-tab--active');
+      document.querySelectorAll('.catalog-tab').forEach(t => {
+        t.addEventListener('click', () => {
+          document.querySelectorAll('.catalog-tab').forEach(x => x.classList.remove('catalog-tab--active'));
+          t.classList.add('catalog-tab--active');
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>

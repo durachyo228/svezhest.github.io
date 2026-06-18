@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О магазине — Свежесть</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <!-- Hero о магазине -->
+  <div class="about-hero">
+    <div class="container">
+      <div class="about-hero__inner">
+        <div>
+          <nav class="breadcrumb">
+            <span class="breadcrumb__item"><a href="index.html">Главная</a></span>
+            <span class="breadcrumb__item breadcrumb__item--active">О магазине</span>
+          </nav>
+          <h1 class="about-hero__title">О магазине «Свежесть»</h1>
+          <p class="about-hero__text">
+            С 2020 года строим
+            лучший магазин разливного пива в Гончарке. Наша миссия — сделать
+            качественное свежее пиво доступным каждому.
+          </p>
+          <a href="catalog.html" class="btn btn--primary">Смотреть каталог</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Преимущества -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section__title">Преимущества магазина</h2>
+      <p class="section__subtitle">Почему тысячи покупателей выбирают «Свежесть»</p>
+      <div class="section__divider"></div>
+      <div class="about-advantages">
+        <div class="about-advantage">
+          <span class="about-advantage__icon">🏆</span>
+          <div class="about-advantage__title">Только свежее пиво</div>
+          <p class="about-advantage__text">Поставки напрямую с пивоварен трижды в неделю. Срок реализации контролируется строго — никакого залежавшегося товара.</p>
+        </div>
+        <div class="about-advantage">
+          <span class="about-advantage__icon">🌿</span>
+          <div class="about-advantage__title">Натуральный состав</div>
+          <p class="about-advantage__text">Мы работаем только с пивоварнями, которые используют натуральные ингредиенты. Никаких консервантов и искусственных добавок.</p>
+        </div>
+        <div class="about-advantage">
+          <span class="about-advantage__icon">🍺</span>
+          <div class="about-advantage__title">3 сорта на кране</div>
+          <p class="about-advantage__text">Одна из крупнейших линеек разливного пива в Москве. Регулярно обновляем ассортимент и добавляем сезонные сорта.</p>
+        </div>
+       
+        <div class="about-advantage">
+          <span class="about-advantage__icon">💰</span>
+          <div class="about-advantage__title">Честные цены</div>
+          <p class="about-advantage__text">Работаем напрямую с пивоварнями, что позволяет предлагать качественное пиво по доступным ценам без лишних наценок.</p>
+        </div>
+        <div class="about-advantage">
+          <span class="about-advantage__icon">🎁</span>
+          <div class="about-advantage__title">Программа лояльности</div>
+          <p class="about-advantage__text">Копите баллы с каждой покупки и обменивайте их на скидки. Наши постоянные клиенты экономят до 30%.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Торговый зал -->
+  <section class="section hall-section">
+    <div class="container">
+      <h2 class="section__title">Торговый зал</h2>
+      <p class="section__subtitle">Приходите и ощутите атмосферу настоящего пивного магазина</p>
+      <div class="section__divider"></div>
+
+      <div class="hall-gallery">
+        <!-- Большое фото слева -->
+        <div class="hall-photo hall-photo--main" data-index="0">
+          <img src="images/torgzal.webp" alt="Торговый зал — общий вид">
+          <div class="hall-photo__overlay">
+            <p class="hall-photo__caption">Общий вид зала</p>
+          </div>
+        </div>
+
+        <!-- Два фото справа -->
+        <div class="hall-col">
+          <div class="hall-photo" data-index="1">
+            <img src="images/krany.webp" alt="Краны разливного пива">
+            <div class="hall-photo__overlay">
+              <p class="hall-photo__caption">Краны разливного пива</p>
+            </div>
+          </div>
+          <div class="hall-photo" data-index="2">
+            <img src="images/street.webp" alt="Вид с улицы">
+            <div class="hall-photo__overlay">
+              <p class="hall-photo__caption">Магазин с улицы</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Лайтбокс -->
+      <div class="hall-lightbox" id="hallLightbox">
+        <button class="hall-lightbox__close" id="hallLightboxClose">&times;</button>
+        <button class="hall-lightbox__nav hall-lightbox__nav--prev" id="hallPrev">&#8249;</button>
+        <div class="hall-lightbox__img-wrap">
+          <img src="" alt="" id="hallLightboxImg">
+        </div>
+        <button class="hall-lightbox__nav hall-lightbox__nav--next" id="hallNext">&#8250;</button>
+        <p class="hall-lightbox__caption" id="hallLightboxCaption"></p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function() {
+      var photos = document.querySelectorAll('.hall-photo');
+      var lightbox = document.getElementById('hallLightbox');
+      var lbImg = document.getElementById('hallLightboxImg');
+      var lbCaption = document.getElementById('hallLightboxCaption');
+      var current = 0;
+
+      function open(idx) {
+        current = idx;
+        var p = photos[idx];
+        lbImg.src = p.querySelector('img').src;
+        lbImg.alt = p.querySelector('img').alt;
+        lbCaption.textContent = p.querySelector('.hall-photo__caption').textContent;
+        lightbox.classList.add('hall-lightbox--open');
+        document.body.style.overflow = 'hidden';
+      }
+      function close() {
+        lightbox.classList.remove('hall-lightbox--open');
+        document.body.style.overflow = '';
+      }
+      function go(dir) {
+        open((current + dir + photos.length) % photos.length);
+      }
+
+      photos.forEach(function(p, i) {
+        p.addEventListener('click', function() { open(i); });
+      });
+      document.getElementById('hallLightboxClose').addEventListener('click', close);
+      document.getElementById('hallPrev').addEventListener('click', function(e) { e.stopPropagation(); go(-1); });
+      document.getElementById('hallNext').addEventListener('click', function(e) { e.stopPropagation(); go(1); });
+      lightbox.addEventListener('click', function(e) { if (e.target === lightbox) close(); });
+      document.addEventListener('keydown', function(e) {
+        if (!lightbox.classList.contains('hall-lightbox--open')) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') go(-1);
+        if (e.key === 'ArrowRight') go(1);
+      });
+    })();
+  </script>
+
+
+  <div id="footer-placeholder"></div>
+
+  <script src="components.js"></script>
+</body>
+</html>

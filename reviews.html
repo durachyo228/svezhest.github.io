@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Отзывы покупателей — Свежесть</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/reviews.css">
+</head>
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <div class="reviews-hero">
+    <div class="container">
+      <div class="reviews-hero__inner">
+        <nav class="breadcrumb">
+          <span class="breadcrumb__item"><a href="index.html">Главная</a></span>
+          <span class="breadcrumb__item breadcrumb__item--active">Отзывы</span>
+        </nav>
+        <h1 class="reviews-hero__title">Отзывы покупателей</h1>
+        <p class="reviews-hero__subtitle">Мнения наших гостей — главный показатель нашей работы</p>
+        <div class="reviews-hero__divider"></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Статистика -->
+      <div class="reviews-stats">
+        <div class="reviews-stat">
+          <div class="reviews-stat__stars">★★★★★</div>
+          <div class="reviews-stat__number">4.9<span>/5</span></div>
+          <div class="reviews-stat__label">Средняя оценка</div>
+        </div>
+        <div class="reviews-stat">
+          <div class="reviews-stat__number">247</div>
+          <div class="reviews-stat__label">Всего отзывов</div>
+        </div>
+        <div class="reviews-stat">
+          <div class="reviews-stat__number">96<span>%</span></div>
+          <div class="reviews-stat__label">Рекомендуют нас</div>
+        </div>
+        <div class="reviews-stat">
+          <div class="reviews-stat__number">4<span>года</span></div>
+          <div class="reviews-stat__label">На рынке</div>
+        </div>
+      </div>
+
+      <div class="reviews-layout">
+
+        <!-- Список отзывов -->
+        <div class="reviews-list">
+
+          <div class="review-card">
+            <div class="review-card__header">
+              <div class="review-card__author">
+                <div class="review-card__avatar">АИ</div>
+                <div>
+                  <div class="review-card__name">Алексей Иванов</div>
+                  <div class="review-card__date">18 мая 2026</div>
+                </div>
+              </div>
+              <div class="review-card__stars">★★★★★</div>
+            </div>
+            <p class="review-card__text">Отличный магазин! Хожу сюда уже больше двух лет. Ассортимент постоянно обновляется, персонал очень хорошо разбирается в пиве и помогает с выбором. Особенно нравится раздел крафтового — всегда есть что-то новое и интересное.</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__header">
+              <div class="review-card__author">
+                <div class="review-card__avatar">МС</div>
+                <div>
+                  <div class="review-card__name">Мария Смирнова</div>
+                  <div class="review-card__date">12 мая 2026</div>
+                </div>
+              </div>
+              <div class="review-card__stars">★★★★★</div>
+            </div>
+            <p class="review-card__text">Зашла впервые по рекомендации подруги — и не пожалела! Продавец помог выбрать отличное пшеничное пиво. Качество свежайшее, это сразу чувствуется. Закуски тоже отличные. Теперь постоянный клиент!</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__header">
+              <div class="review-card__author">
+                <div class="review-card__avatar">ДК</div>
+                <div>
+                  <div class="review-card__name">Дмитрий Козлов</div>
+                  <div class="review-card__date">5 мая 2026</div>
+                </div>
+              </div>
+              <div class="review-card__stars">★★★★☆</div>
+            </div>
+            <p class="review-card__text">Хороший магазин с большим выбором. Немного жаль, что не всегда есть любимый сорт — нефильтрованное иногда заканчивается к вечеру. Но в целом очень доволен, буду приходить снова.</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__header">
+              <div class="review-card__author">
+                <div class="review-card__avatar">ЕП</div>
+                <div>
+                  <div class="review-card__name">Елена Петрова</div>
+                  <div class="review-card__date">28 апреля 2026</div>
+                </div>
+              </div>
+              <div class="review-card__stars">★★★★★</div>
+            </div>
+            <p class="review-card__text">Брали закуски и пиво на корпоратив — всё было на высшем уровне! Помогли с подбором, всё доставили свежим. Гости были в восторге. Спасибо команде «Свежести» за профессионализм!</p>
+          </div>
+
+
+        </div>
+
+        <!-- Форма отзыва -->
+        <div class="review-form-wrap">
+          <div class="review-form">
+            <h3 class="review-form__title">Оставить отзыв</h3>
+            <p class="review-form__subtitle">Поделитесь своим мнением о нашем магазине</p>
+
+            <div class="form-group">
+              <label class="form-group__label form-group__label--required">Фамилия и имя</label>
+              <input type="text" class="form-group__input" placeholder="Иванов Иван">
+            </div>
+
+            <div class="form-group">
+              <label class="form-group__label">Ваш e-mail</label>
+              <input type="email" class="form-group__input" placeholder="example@mail.ru">
+            </div>
+
+            <div class="form-group">
+              <label class="form-group__label">Оценка</label>
+              <div class="form-stars" id="formStars">
+                <span class="form-stars__star form-stars__star--active" data-val="1">★</span>
+                <span class="form-stars__star form-stars__star--active" data-val="2">★</span>
+                <span class="form-stars__star form-stars__star--active" data-val="3">★</span>
+                <span class="form-stars__star form-stars__star--active" data-val="4">★</span>
+                <span class="form-stars__star form-stars__star--active" data-val="5">★</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-group__label form-group__label--required">Текст сообщения</label>
+              <textarea class="form-group__textarea" rows="5" placeholder="Расскажите о вашем впечатлении..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn--primary" type="button" onclick="submitReview(this)">Отправить</button>
+              <button class="btn btn--outline" type="button" onclick="clearForm(this)">Очистить</button>
+            </div>
+            <p class="form-note">* — обязательные поля</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="components.js"></script>
+  <script>
+    // Звёзды в форме
+    const stars = document.querySelectorAll('.form-stars__star');
+    let rating = 5;
+    stars.forEach(s => {
+      s.addEventListener('click', () => {
+        rating = +s.dataset.val;
+        stars.forEach(st => {
+          st.classList.toggle('form-stars__star--active', +st.dataset.val <= rating);
+        });
+      });
+      s.addEventListener('mouseenter', () => {
+        const v = +s.dataset.val;
+        stars.forEach(st => st.classList.toggle('form-stars__star--active', +st.dataset.val <= v));
+      });
+      s.addEventListener('mouseleave', () => {
+        stars.forEach(st => st.classList.toggle('form-stars__star--active', +st.dataset.val <= rating));
+      });
+    });
+
+    function submitReview(btn) {
+      const form = btn.closest('.review-form');
+      const name = form.querySelector('input[type="text"]').value.trim();
+      const text = form.querySelector('textarea').value.trim();
+      if (!name) { alert('Пожалуйста, укажите ваше имя'); return; }
+      if (!text) { alert('Пожалуйста, напишите текст отзыва'); return; }
+      alert('Спасибо за ваш отзыв! Он появится после модерации.');
+      clearForm(btn);
+    }
+
+    function clearForm(btn) {
+      const form = btn.closest('.review-form');
+      form.querySelectorAll('input, textarea').forEach(el => el.value = '');
+      rating = 5;
+      stars.forEach(st => st.classList.add('form-stars__star--active'));
+    }
+  </script>
+</body>
+</html>

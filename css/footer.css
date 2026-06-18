@@ -1,0 +1,103 @@
+/* FOOTER — подвал сайта */
+
+.footer {
+  background: var(--color-dark-green);
+  color: rgba(255,255,255,.75);
+  padding: 48px 0 0;
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 30px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+/* Логотип + описание */
+.footer__brand {}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  text-decoration: none;
+}
+.footer__logo-icon {
+  width: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.footer__desc {
+  font-size: .88rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: rgba(255,255,255,.65);
+}
+
+.footer__phone {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  font-family: var(--font-heading);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+.footer__phone:hover { color: var(--color-gold-light); }
+
+/* Навигация в подвале */
+.footer__nav-title {
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-weight: 700;
+  color: var(--color-gold);
+  margin-bottom: 20px;
+  font-family: var(--font-body);
+}
+
+.footer__nav-list { display: flex; flex-direction: column; gap: 10px; }
+
+.footer__nav-link {
+  font-size: .88rem;
+  color: rgba(255,255,255,.7);
+  text-decoration: none;
+  transition: color var(--transition);
+  position: relative;
+  padding-left: 14px;
+}
+.footer__nav-link::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: var(--color-gold);
+}
+.footer__nav-link:hover { color: var(--color-gold); }
+
+/* Нижняя строка */
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  padding: 18px 0;
+  font-size: .8rem;
+  color: rgba(255,255,255,.4);
+  gap: 20px;
+  flex-direction: column;
+}
+
+.footer__copy {}
+.footer__dev { color: rgba(255,255,255,.3); }
+
+@media (max-width: 900px) {
+  .footer__inner { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .footer__brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 560px) {
+  .footer__inner { grid-template-columns: 1fr; gap: 28px; }
+  .footer__bottom { flex-direction: column; gap: 6px; text-align: center; }
+}
